@@ -1,7 +1,7 @@
 use leptos::prelude::*;
 
-use crate::components::home_hero::HomeHero;
-use crate::components::home_metric::HomeMetric;
+use crate::components::HomeHero;
+use crate::components::HomeMetric;
 use crate::i18n::Text;
 use crate::preferences::tr;
 
@@ -29,7 +29,7 @@ pub fn Home() -> impl IntoView {
                     <article class="home-approach-card compute">
                         <img
                             class="home-approach-image"
-                            src="/images/home/compute.svg"
+                            src="/images/compute.svg"
                             alt=""
                             loading="lazy"
                         />
@@ -40,7 +40,7 @@ pub fn Home() -> impl IntoView {
                     <article class="home-approach-card ray-tracing">
                         <img
                             class="home-approach-image"
-                            src="/images/home/ray-tracing.svg"
+                            src="/images/ray-tracing.svg"
                             alt=""
                             loading="lazy"
                         />

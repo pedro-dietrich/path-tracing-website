@@ -14,7 +14,7 @@ pub fn HomeHero() -> impl IntoView {
             </div>
             <figure class="home-hero-image">
                 <img
-                    src="/images/home/hero.png"
+                    src="/images/sponza-atrium.png"
                     alt=tr(Text::HomeImageCaption)
                     fetchpriority="high"
                     width="1920"

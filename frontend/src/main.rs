@@ -9,7 +9,7 @@ use leptos_router::{
     path
 };
 
-use components::navbar::Navbar;
+use components::Navbar;
 use pages::{
     about::About,
     home::Home,
