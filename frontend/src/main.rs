@@ -1,4 +1,5 @@
 mod components;
+mod data;
 mod i18n;
 mod pages;
 mod preferences;
