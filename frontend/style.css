@@ -208,6 +208,15 @@ body {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
+    .about-academic-grid {
+        grid-template-columns: minmax(0, 1fr) 150px;
+        gap: 24px;
+    }
+
+    .about-technologies-grid {
+        gap: 12px;
+    }
+
     .speedup-grid,
     .heatmap-grid {
         gap: 12px;
@@ -285,6 +294,69 @@ body {
 
     .results-section {
         padding: 24px 0;
+    }
+
+    .about-page {
+        padding: 0 16px 48px;
+    }
+
+    .about-section {
+        padding: 24px 0;
+    }
+
+    .about-academic-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-academic-details {
+        gap: 12px 16px;
+        font-size: 0.9rem;
+    }
+
+    .about-institution {
+        max-width: 140px;
+        margin: 8px auto 0;
+    }
+
+    .about-repository {
+        grid-template-columns: 40px minmax(0, 1fr);
+        gap: 16px;
+        padding: 20px 16px;
+    }
+
+    .about-repository-logo,
+    .about-repository-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .about-resource {
+        grid-template-columns: 24px minmax(0, 1fr) auto;
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .about-resource-icon {
+        width: 24px;
+        height: 24px;
+    }
+
+    .about-resource-format {
+        display: none;
+    }
+
+    .about-technologies-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .about-technology {
+        padding: 16px 12px;
+    }
+
+    .about-technology img {
+        width: 48px;
+        height: 48px;
     }
 
     .speedup-grid,
@@ -688,6 +760,238 @@ body {
 
 .results-section > p {
     margin: 0 0 24px;
+}
+
+.about-page {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 32px 64px;
+    color: var(--text);
+}
+
+.about-page p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.about-section {
+    padding: 32px 0;
+    border-top: 1px solid var(--border);
+}
+
+.about-section h2 {
+    margin: 0 0 20px;
+    font-size: 1.6rem;
+}
+
+.about-section > p {
+    margin: 0 0 24px;
+}
+
+.about-academic-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 200px;
+    align-items: center;
+    gap: 48px;
+}
+
+.about-project-title {
+    margin: 0 0 16px;
+    font-size: 1.35rem;
+    line-height: 1.5;
+}
+
+.about-academic-content > p {
+    margin: 0 0 24px;
+}
+
+.about-academic-details {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: 14px 24px;
+    margin: 0;
+}
+
+.about-academic-details dt {
+    font-weight: 600;
+    color: var(--muted);
+}
+
+.about-academic-details dd {
+    margin: 0;
+}
+
+.about-institution {
+    margin: 0;
+    text-align: center;
+}
+
+.about-institution img {
+    width: 100%;
+    max-height: 160px;
+    object-fit: contain;
+}
+
+.about-institution figcaption {
+    margin-top: 16px;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--muted);
+}
+
+.about-repositories {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.about-repository {
+    display: grid;
+    grid-template-columns: 72px minmax(0, 1fr);
+    align-items: center;
+    gap: 24px;
+    padding: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.about-repository-logo {
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
+}
+
+.about-repository-icon {
+    width: 48px;
+    height: 48px;
+    justify-self: center;
+    color: var(--accent);
+}
+
+.about-repository-content h3 {
+    margin: 0 0 8px;
+    font-size: 1.15rem;
+}
+
+.about-repository-content p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.about-repository-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+    color: var(--accent);
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.about-repository-link:hover {
+    text-decoration: underline;
+}
+
+.about-resources {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.about-resource {
+    display: grid;
+    grid-template-columns: 32px minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 24px;
+    color: var(--text);
+    text-decoration: none;
+    transition: background-color 150ms;
+}
+
+.about-resource + .about-resource {
+    border-top: 1px solid var(--border);
+}
+
+.about-resource:hover {
+    background: var(--surface);
+}
+
+.about-resource-icon {
+    width: 28px;
+    height: 28px;
+    color: var(--muted);
+}
+
+.about-resource-content h3 {
+    margin: 0 0 6px;
+    font-size: 1rem;
+}
+
+.about-resource-content p {
+    margin: 0;
+    font-size: 0.85rem;
+}
+
+.about-resource-format {
+    font-family: monospace;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--muted);
+}
+
+.about-resource-arrow {
+    font-size: 1.1rem;
+    color: var(--accent);
+}
+
+.about-technologies-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.about-technology {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 16px;
+    color: var(--text);
+    text-align: center;
+    text-decoration: none;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    transition:
+        border-color 150ms,
+        background-color 150ms;
+}
+
+.about-technology:hover {
+    border-color: var(--border);
+    background: var(--surface);
+}
+
+.about-technology img {
+    height: 64px;
+    object-fit: contain;
+    margin-bottom: 16px;
+}
+
+.about-technology h3 {
+    margin: 0 0 8px;
+    font-size: 1.05rem;
+}
+
+.about-technology p {
+    margin: 0;
+    font-size: 0.85rem;
+}
+
+.about-page a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
 }
 
 .scene-card {
