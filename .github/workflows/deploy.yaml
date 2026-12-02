@@ -36,7 +36,7 @@ jobs:
         uses: Swatinem/rust-cache@v2
 
       - name: Install Trunk
-        run: cargo install trunk --locked
+        run: cargo install --locked trunk
 
       - name: Build frontend
         working-directory: frontend
