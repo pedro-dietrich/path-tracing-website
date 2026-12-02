@@ -2,20 +2,26 @@ use leptos::prelude::*;
 
 use crate::i18n::Text;
 use crate::preferences::tr;
+use crate::components::LocalizedImage;
 
 #[component]
 pub fn SceneCard(
     title: &'static str,
     image: &'static str,
     description: Text,
+    #[prop(default = false)]
+    localized: bool,
+    #[prop(default = true)]
+    expandable: bool,
 ) -> impl IntoView {
     view! {
         <article class="scene-card">
-            <img
+            <LocalizedImage
+                image=image
+                alt=move || title
                 class="scene-card-image"
-                src=image
-                alt=title
-                loading="lazy"
+                localized=localized
+                expandable=expandable
             />
             <div class="scene-card-content">
                 <h3>{title}</h3>

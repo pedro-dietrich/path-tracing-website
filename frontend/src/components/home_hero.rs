@@ -2,6 +2,7 @@ use leptos::prelude::*;
 
 use crate::i18n::Text;
 use crate::preferences::tr;
+use crate::components::LocalizedImage;
 
 #[component]
 pub fn HomeHero() -> impl IntoView {
@@ -13,12 +14,11 @@ pub fn HomeHero() -> impl IntoView {
                 <p class="home-hero-description">{tr(Text::HomeDescription)}</p>
             </div>
             <figure class="home-hero-image">
-                <img
-                    src="/images/sponza-atrium.png"
+                <LocalizedImage
+                    image="/images/sponza-atrium.png"
                     alt=tr(Text::HomeImageCaption)
-                    fetchpriority="high"
-                    width="1920"
-                    height="1080"
+                    localized=false
+                    expandable=true
                 />
                 <figcaption>{tr(Text::HomeImageCaption)}</figcaption>
             </figure>

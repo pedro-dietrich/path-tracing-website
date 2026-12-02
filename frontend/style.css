@@ -208,6 +208,15 @@ body {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
+    .implementation-split,
+    .implementation-split.reverse {
+        gap: 24px;
+    }
+
+    .implementation-techniques-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
     .about-academic-grid {
         grid-template-columns: minmax(0, 1fr) 150px;
         gap: 24px;
@@ -229,6 +238,44 @@ body {
     .comparison-chart.vertical .chart-bars {
         padding: 0 4px;
         gap: 6px;
+    }
+
+    .technical-figure {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 700px) {
+    .implementation-page {
+        padding: 0 16px 48px;
+    }
+
+    .implementation-section {
+        padding: 24px 0;
+    }
+
+    .implementation-split,
+    .implementation-split.reverse {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .implementation-split.reverse > .technical-figure,
+    .implementation-split.reverse > .implementation-prose {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .implementation-techniques-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .technical-figure img {
+        max-height: 280px;
+    }
+
+    .implementation-table th,
+    .implementation-table td {
+        padding: 12px;
     }
 }
 
@@ -357,6 +404,20 @@ body {
     .about-technology img {
         width: 48px;
         height: 48px;
+    }
+
+    .image-lightbox-backdrop {
+        padding: 40px 12px;
+    }
+
+    .image-lightbox-image {
+        max-width: calc(100vw - 24px);
+        max-height: calc(100dvh - 80px);
+    }
+
+    .image-lightbox-close {
+        right: 0;
+        top: -40px;
     }
 
     .speedup-grid,
@@ -762,6 +823,71 @@ body {
     margin: 0 0 24px;
 }
 
+.implementation-page {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 32px 64px;
+    color: var(--text);
+}
+
+.implementation-page p {
+    color: var(--muted);
+    line-height: 1.75;
+}
+
+.implementation-section {
+    padding: 32px 0;
+    border-top: 1px solid var(--border);
+}
+
+.implementation-section h2 {
+    margin: 0 0 24px;
+    font-size: 1.6rem;
+}
+
+.implementation-section > p {
+    margin: 0 0 24px;
+}
+
+.implementation-subheading {
+    margin: 32px 0 20px;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.implementation-prose p {
+    margin: 0;
+}
+
+.implementation-prose p + p {
+    margin-top: 16px;
+}
+
+.implementation-split {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1.2fr)
+        minmax(0, 1fr);
+    align-items: center;
+    gap: 40px;
+}
+
+.implementation-split.reverse {
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1.2fr);
+}
+
+.implementation-split.reverse > .technical-figure {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.implementation-split.reverse > .implementation-prose {
+    grid-column: 2;
+    grid-row: 1;
+}
+
 .about-page {
     max-width: 1180px;
     margin: 0 auto;
@@ -994,6 +1120,100 @@ body {
     outline-offset: 3px;
 }
 
+.localized-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.localized-image-button {
+    display: block;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    border: none;
+    background: transparent;
+    cursor: zoom-in;
+}
+
+.localized-image-button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+
+.localized-image-button > img {
+    transition: filter 150ms;
+}
+
+.localized-image-button:hover > img {
+    filter: brightness(0.94);
+}
+
+.image-lightbox-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
+    padding: 48px 24px;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(3px);
+    cursor: zoom-out
+}
+
+.image-lightbox-panel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    max-width: 100%;
+    max-height: 100%;
+    cursor: default;
+}
+
+.image-lightbox-image {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: calc(100vw - 48px);
+    max-height: calc(100dvh - 96px);
+    object-fit: contain;
+    background: #ffffff;
+    border-radius: 6px;
+    box-shadow: 0 16px 64px rgba(0, 0, 0, 0.4);
+}
+
+.image-lightbox-close {
+    position: absolute;
+    top: -14px;
+    right: -14px;
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 1px solid #64748b;
+    border-radius: 50%;
+    background: #182230;
+    color: #ffffff;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.image-lightbox-close:hover {
+    opacity: 0.9;
+}
+
+.image-lightbox-close:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 3px;
+}
+
 .scene-card {
     overflow: hidden;
     background: var(--surface);
@@ -1002,8 +1222,8 @@ body {
 }
 
 .scene-card-image {
-    display: block;
-    width: 100%;
+    /*display: block;
+    width: 100%;*/
     aspect-ratio: 16 / 9;
     object-fit: cover;
 }
@@ -1380,6 +1600,12 @@ body {
     border-radius: 8px;
 }
 
+.heatmap-card-image {
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #000;
+}
+
 .heatmap-card img {
     display: block;
     width: 100%;
@@ -1500,4 +1726,164 @@ body {
 
 .results-conclusion p + p {
     margin-top: 16px;
+}
+
+.technical-figure {
+    margin: 0;
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface);
+}
+
+.technical-figure-image {
+    background: #ffffff;
+    border-radius: 6px;
+}
+
+.technical-figure img {
+    display: block;
+    width: 100%;
+    max-height: 340px;
+    object-fit: contain;
+}
+
+.technical-figure figcaption {
+    margin-top: 16px;
+    text-align: center;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: var(--muted);
+}
+
+.implementation-techniques-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.technique-card {
+    padding: 20px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.technique-card h4 {
+    margin: 0 0 10px;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.technique-card p {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.65;
+}
+
+.compute-section {
+    --approach-color: var(--compute);
+}
+
+.ray-tracing-section {
+    --approach-color: var(--ray-tracing);
+}
+
+.implementation-approach-heading {
+    padding-left: 16px;
+    border-left: 4px solid var(--approach-color);
+}
+
+.implementation-shader-list {
+    margin: 24px 0 0;
+}
+
+.implementation-shader-list dt {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.implementation-shader-list dt code {
+    padding: 2px 6px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: var(--ray-tracing);
+}
+
+.implementation-shader-list dd {
+    margin: 0 0 18px;
+    font-size: 0.9rem;
+    line-height: 1.65;
+    color: var(--muted);
+}
+
+.implementation-shader-list dd:last-child {
+    margin-bottom: 0;
+}
+
+.implementation-table-wrapper {
+    margin-top: 24px;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.implementation-table {
+    width: 100%;
+    min-width: 560px;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.implementation-table th,
+.implementation-table td {
+    padding: 16px 20px;
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.6;
+}
+
+.implementation-table thead {
+    background: var(--surface);
+}
+
+.implementation-table thead th {
+    width: 36%;
+    font-weight: 600;
+}
+
+.implementation-table thead th:first-child {
+    width: 28%;
+}
+
+.implementation-table tbody tr {
+    border-top: 1px solid var(--border);
+}
+
+.implementation-table tbody th {
+    font-weight: 500;
+}
+
+.implementation-table tbody td {
+    color: var(--muted);
+}
+
+.implementation-table tbody tr:hover {
+    background: var(--surface);
+}
+
+.implementation-compute-column {
+    color: var(--compute);
+}
+
+.implementation-rt-column {
+    color: var(--ray-tracing);
 }
