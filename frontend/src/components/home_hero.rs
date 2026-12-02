@@ -15,7 +15,7 @@ pub fn HomeHero() -> impl IntoView {
             </div>
             <figure class="home-hero-image">
                 <LocalizedImage
-                    image="/images/sponza-atrium.png"
+                    image="images/sponza-atrium.png"
                     alt=tr(Text::HomeImageCaption)
                     localized=false
                     expandable=true

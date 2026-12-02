@@ -42,7 +42,7 @@ pub fn About() -> impl IntoView {
                     </div>
                     <figure class="about-institution">
                         <img
-                            src="/images/poli-logo.png"
+                            src="images/poli-logo.png"
                             alt=INSTITUTION_NAME
                             loading="lazy"
                         />
@@ -58,7 +58,7 @@ pub fn About() -> impl IntoView {
                     <article class="about-repository">
                         <span
                             class="svg-icon about-repository-icon"
-                            style="--icon: url('/icons/gear.svg')"
+                            style="--icon: url('icons/gear.svg')"
                             aria-hidden="true"
                         />
                         <div class="about-repository-content">
@@ -73,7 +73,7 @@ pub fn About() -> impl IntoView {
                     <article class="about-repository">
                         <span
                             class="svg-icon about-repository-icon"
-                            style="--icon: url('/icons/code.svg')"
+                            style="--icon: url('icons/code.svg')"
                             aria-hidden="true"
                         />
                         <div class="about-repository-content">
@@ -94,19 +94,19 @@ pub fn About() -> impl IntoView {
                 <div class="about-technologies-grid">
                     <TechnologyCard
                         name="C++"
-                        logo="/images/cpp-logo.svg"
+                        logo="images/cpp-logo.svg"
                         description=Text::AboutCppDescription
                         website="https://isocpp.org/"
                     />
                     <TechnologyCard
                         name="Vulkan"
-                        logo="/images/vulkan-logo.png"
+                        logo="images/vulkan-logo.png"
                         description=Text::AboutVulkanDescription
                         website="https://www.vulkan.org/"
                     />
                     <TechnologyCard
                         name="GLSL"
-                        logo="/images/unofficial-glsl-logo.svg"
+                        logo="images/unofficial-glsl-logo.svg"
                         description=Text::AboutGlslDescription
                         website="https://github.com/KhronosGroup/GLSL"
                     />

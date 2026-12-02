@@ -29,7 +29,7 @@ pub fn Home() -> impl IntoView {
                     <article class="home-approach-card compute">
                         <img
                             class="home-approach-image"
-                            src="/images/compute.svg"
+                            src="images/compute.svg"
                             alt=""
                             loading="lazy"
                         />
@@ -40,7 +40,7 @@ pub fn Home() -> impl IntoView {
                     <article class="home-approach-card ray-tracing">
                         <img
                             class="home-approach-image"
-                            src="/images/ray-tracing.svg"
+                            src="images/ray-tracing.svg"
                             alt=""
                             loading="lazy"
                         />
@@ -56,19 +56,19 @@ pub fn Home() -> impl IntoView {
                 <p class="home-section-description">{tr(Text::HomeResearchDescription)}</p>
                 <div class="home-metrics-grid">
                     <HomeMetric
-                        icon="/icons/timer.svg"
+                        icon="icons/timer.svg"
                         title=Text::HomeMetricTimeTitle
                         description=Text::HomeMetricTimeDescription
                         unit="ms"
                     />
                     <HomeMetric
-                        icon="/icons/gauge.svg"
+                        icon="icons/gauge.svg"
                         title=Text::HomeMetricSamplesTitle
                         description=Text::HomeMetricSamplesDescription
                         unit="samples/s"
                     />
                     <HomeMetric
-                        icon="/icons/memory.svg"
+                        icon="icons/memory.svg"
                         title=Text::HomeMetricMemoryTitle
                         description=Text::HomeMetricMemoryDescription
                         unit="MB"
