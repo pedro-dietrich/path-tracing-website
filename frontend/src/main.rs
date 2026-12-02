@@ -1,4 +1,5 @@
 mod components;
+mod data;
 mod i18n;
 mod pages;
 mod preferences;
@@ -9,7 +10,7 @@ use leptos_router::{
     path
 };
 
-use components::navbar::Navbar;
+use components::Navbar;
 use pages::{
     about::About,
     home::Home,

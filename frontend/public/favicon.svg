@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-label="Path tracing icon">
+  <defs>
+    <style>
+      .ray-in {
+        stroke: #d400ff;
+        stroke-width: 3;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+
+      .triangle {
+        stroke: #00ffff;
+        stroke-width: 3;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+
+      .ray-out {
+        stroke: #0000ff;
+        stroke-width: 3;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+    </style>
+  </defs>
+
+  <path class="triangle" d="M5 30 L52 4 L38 62 Z" />
+  <path class="ray-in" d="M29 27 L30 34 M23 33 L30 34 M2 8 L30 34" />
+  <path class="ray-out" d="M56 32 L62 38 M55 42 L62 38 M30 34 L62 38" />
+</svg>
