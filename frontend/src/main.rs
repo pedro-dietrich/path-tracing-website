@@ -18,20 +18,22 @@ use pages::{
     methodology::Methodology,
     results::Results
 };
-
 use preferences::init_preferences;
+
+pub const BASE_PATH: &str = match option_env!("APP_BASE_PATH") {
+    Some(path) => path,
+    None => "",
+};
 
 #[component]
 fn App() -> impl IntoView {
     init_preferences();
 
     view! {
-        <Router>
+        <Router base=BASE_PATH>
             <Navbar />
             <main class="content">
-                <Routes fallback=|| view! {
-                    <h1>"404 - Page not found"</h1>
-                }>
+                <Routes fallback=|| view! { <h1>"404 - Page not found"</h1> }>
                     <Route path=path!("/") view=Home />
                     <Route path=path!("/methodology") view=Methodology />
                     <Route path=path!("/results") view=Results />

@@ -41,17 +41,17 @@ fn EvaluationScenes() -> impl IntoView {
             <div class="methodology-scenes-grid">
                 <SceneCard
                     title="Cornell Box"
-                    image="/images/cornell-box.png"
+                    image="images/cornell-box.png"
                     description=Text::MethodologyCornellDescription
                 />
                 <SceneCard
                     title="Stanford Dragon"
-                    image="/images/stanford-dragon.png"
+                    image="images/stanford-dragon.png"
                     description=Text::MethodologyDragonDescription
                 />
                 <SceneCard
                     title="Sponza Atrium"
-                    image="/images/sponza-atrium.png"
+                    image="images/sponza-atrium.png"
                     description=Text::MethodologySponzaDescription
                 />
             </div>
@@ -99,25 +99,25 @@ fn PerformanceMetrics() -> impl IntoView {
             <p>{tr(Text::MethodologyMetricsDescription)}</p>
             <div class="methodology-metrics-grid">
                 <MetricCard
-                    icon="/icons/cpu.svg"
+                    icon="icons/cpu.svg"
                     title=Text::MethodologyGpuTimeTitle
                     description=Text::MethodologyGpuTimeDescription
                     unit="ms"
                 />
                 <MetricCard
-                    icon="/icons/timer.svg"
+                    icon="icons/timer.svg"
                     title=Text::MethodologyFrameTimeTitle
                     description=Text::MethodologyFrameTimeDescription
                     unit="ms"
                 />
                 <MetricCard
-                    icon="/icons/gauge.svg"
+                    icon="icons/gauge.svg"
                     title=Text::MethodologyThroughputTitle
                     description=Text::MethodologyThroughputDescription
                     unit="samples/s"
                 />
                 <MetricCard
-                    icon="/icons/memory.svg"
+                    icon="icons/memory.svg"
                     title=Text::MethodologyMemoryTitle
                     description=Text::MethodologyMemoryDescription
                     unit="MB"

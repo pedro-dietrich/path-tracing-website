@@ -20,7 +20,7 @@ pub fn Implementation() -> impl IntoView {
                         <p>{tr(Text::ImplementationArchitectureDescription2)}</p>
                     </div>
                     <TechnicalFigure
-                        image="/images/system-architecture.png"
+                        image="images/system-architecture.png"
                         caption=Text::ImplementationArchitectureCaption
                     />
                 </div>
@@ -34,7 +34,7 @@ pub fn Implementation() -> impl IntoView {
                         <p>{tr(Text::ImplementationPathTracingDescription2)}</p>
                     </div>
                     <TechnicalFigure
-                        image="/images/path-tracing.png"
+                        image="images/path-tracing.png"
                         caption=Text::ImplementationPathTracingCaption
                     />
                 </div>
@@ -79,7 +79,7 @@ pub fn Implementation() -> impl IntoView {
                         <p>{tr(Text::ImplementationBvhDescription2)}</p>
                     </div>
                     <TechnicalFigure
-                        image="/images/bvh-construction.png"
+                        image="images/bvh-construction.png"
                         caption=Text::ImplementationBvhCaption
                         localized=true
                     />
@@ -92,7 +92,7 @@ pub fn Implementation() -> impl IntoView {
                         <p>{tr(Text::ImplementationTraversalDescription2)}</p>
                     </div>
                     <TechnicalFigure
-                        image="/images/bvh-traversal.svg"
+                        image="images/bvh-traversal.svg"
                         caption=Text::ImplementationTraversalCaption
                         localized=true
                     />
@@ -129,7 +129,7 @@ pub fn Implementation() -> impl IntoView {
                         </dl>
                     </div>
                     <TechnicalFigure
-                        image="/images/ray-tracing-pipeline.png"
+                        image="images/ray-tracing-pipeline.png"
                         caption=Text::ImplementationPipelineCaption
                         expandable=false
                     />

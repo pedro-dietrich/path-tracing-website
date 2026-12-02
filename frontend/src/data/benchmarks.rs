@@ -31,7 +31,7 @@ impl SceneBenchmark {
 pub const BENCHMARKS: [SceneBenchmark; 3] = [
     SceneBenchmark {
         name: "Cornell Box",
-        heatmap: "/images/cornell-aabb-test-heatmap.png",
+        heatmap: "images/cornell-aabb-test-heatmap.png",
         bvh4_size_bytes: 2_720,
         compute: ImplementationResults {
             gpu_mean_ms: 2.0783,
@@ -46,7 +46,7 @@ pub const BENCHMARKS: [SceneBenchmark; 3] = [
     },
     SceneBenchmark {
         name: "Stanford Dragon",
-        heatmap: "/images/dragon-aabb-test-heatmap.png",
+        heatmap: "images/dragon-aabb-test-heatmap.png",
         bvh4_size_bytes: 66_225_792,
         compute: ImplementationResults {
             gpu_mean_ms: 4.1991,
@@ -61,7 +61,7 @@ pub const BENCHMARKS: [SceneBenchmark; 3] = [
     },
     SceneBenchmark {
         name: "Sponza Atrium",
-        heatmap: "/images/sponza-aabb-test-heatmap.png",
+        heatmap: "images/sponza-aabb-test-heatmap.png",
         bvh4_size_bytes: 20_618_576,
         compute: ImplementationResults {
             gpu_mean_ms: 38.2632,
