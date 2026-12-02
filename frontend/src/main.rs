@@ -25,6 +25,14 @@ pub const BASE_PATH: &str = match option_env!("APP_BASE_PATH") {
     None => "",
 };
 
+pub fn app_path(path: &str) -> String {
+    format!(
+        "{}/{}",
+        BASE_PATH.trim_end_matches('/'),
+        path.trim_start_matches('/')
+    )
+}
+
 #[component]
 fn App() -> impl IntoView {
     init_preferences();
