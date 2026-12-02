@@ -32,6 +32,9 @@ jobs:
           rustup default stable
           rustup target add wasm32-unknown-unknown
 
+      - name: Cache Rust dependencies
+        uses: Swatinem/rust-cache@v2
+
       - name: Install Trunk
         run: cargo install trunk --locked
 
@@ -40,8 +43,7 @@ jobs:
         env:
           APP_BASE_PATH: ${{ steps.pages.outputs.base_path }}
         run: |
-          trunk build --release \
-            --public-url "${APP_BASE_PATH}/"
+          trunk build --release --public-url "${APP_BASE_PATH}/"
 
       - name: Generate route entry points
         working-directory: frontend

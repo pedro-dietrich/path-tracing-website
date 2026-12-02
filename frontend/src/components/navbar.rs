@@ -1,6 +1,7 @@
 use leptos::prelude::*;
 use leptos_router::components::A;
 
+use crate::app_path;
 use crate::i18n::{Language, Text};
 use crate::preferences::{tr, Preferences, Theme};
 
@@ -19,17 +20,17 @@ pub fn Navbar() -> impl IntoView {
     view! {
         <header class="topbar">
             <div class="topbar-inner">
-                <A href="/" exact=true attr:class="brand">
+                <A href=app_path("/") exact=true attr:class="brand">
                     <span class="brand-title">{tr(Text::NavbarTitle)}</span>
                     <span class="brand-subtitle">{tr(Text::NavbarSubtitle)}</span>
                 </A>
 
                 <nav class="nav-links" aria-label="Main navigation">
-                    <A href="/" exact=true>{tr(Text::Home)}</A>
-                    <A href="/methodology">{tr(Text::Methodology)}</A>
-                    <A href="/results">{tr(Text::Results)}</A>
-                    <A href="/implementation">{tr(Text::Implementation)}</A>
-                    <A href="/about">{tr(Text::About)}</A>
+                    <A href=app_path("/") exact=true>{tr(Text::Home)}</A>
+                    <A href=app_path("/methodology")>{tr(Text::Methodology)}</A>
+                    <A href=app_path("/results")>{tr(Text::Results)}</A>
+                    <A href=app_path("/implementation")>{tr(Text::Implementation)}</A>
+                    <A href=app_path("/about")>{tr(Text::About)}</A>
                 </nav>
 
                 <div class="nav-settings">
