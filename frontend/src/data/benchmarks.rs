@@ -34,14 +34,14 @@ pub const BENCHMARKS: [SceneBenchmark; 3] = [
         heatmap: "images/cornell-aabb-test-heatmap.png",
         bvh4_size_bytes: 2_720,
         compute: ImplementationResults {
-            gpu_mean_ms: 2.0783,
-            samples_per_second: 997_751_300.0,
-            rays_per_sample: 2.200,
+            gpu_mean_ms: 1.9428,
+            samples_per_second: 1_067_325.5,
+            rays_per_sample: 1.9900,
         },
         ray_tracing: ImplementationResults {
-            gpu_mean_ms: 1.6846,
-            samples_per_second: 1_230_900_500.0,
-            rays_per_sample: 1.9900003858,
+            gpu_mean_ms: 1.6801,
+            samples_per_second: 1_234_212.5,
+            rays_per_sample: 1.9899,
         },
     },
     SceneBenchmark {
@@ -49,14 +49,14 @@ pub const BENCHMARKS: [SceneBenchmark; 3] = [
         heatmap: "images/dragon-aabb-test-heatmap.png",
         bvh4_size_bytes: 66_225_792,
         compute: ImplementationResults {
-            gpu_mean_ms: 4.1991,
-            samples_per_second: 493_821_800.0,
-            rays_per_sample: 1.256,
+            gpu_mean_ms: 3.9806,
+            samples_per_second: 520_926.5,
+            rays_per_sample: 1.2321,
         },
         ray_tracing: ImplementationResults {
-            gpu_mean_ms: 1.4761,
-            samples_per_second: 1_404_796_000.0,
-            rays_per_sample: 1.2348836902,
+            gpu_mean_ms: 1.5093,
+            samples_per_second: 1_373_881.9,
+            rays_per_sample: 1.2322,
         },
     },
     SceneBenchmark {
@@ -64,14 +64,14 @@ pub const BENCHMARKS: [SceneBenchmark; 3] = [
         heatmap: "images/sponza-aabb-test-heatmap.png",
         bvh4_size_bytes: 20_618_576,
         compute: ImplementationResults {
-            gpu_mean_ms: 38.2632,
-            samples_per_second: 54_193_000.0,
-            rays_per_sample: 4.068,
+            gpu_mean_ms: 34.1966,
+            samples_per_second: 60_637.6,
+            rays_per_sample: 3.3799,
         },
         ray_tracing: ImplementationResults {
-            gpu_mean_ms: 12.3679,
-            samples_per_second: 167_660_100.0,
-            rays_per_sample: 3.39148030961,
+            gpu_mean_ms: 12.3615,
+            samples_per_second: 167_746.6,
+            rays_per_sample: 3.3865,
         },
     },
 ];

@@ -362,8 +362,8 @@ pub fn translate(lang: Language, key: Text) -> &'static str {
         (Language::PtBr, ResultsGpuTimeDescription) => "O cenário Cornell Box apresentou a menor diferença de desempenho entre as implementações. Nos cenários Stanford Dragon e Sponza Atrium, o pipeline de Ray Tracing apresentou tempos de execução substancialmente menores, indicando maiores benefícios da aceleração por hardware nessas cargas de trabalho.",
         (Language::En, ResultsThroughputTitle) => "Sampling throughput",
         (Language::PtBr, ResultsThroughputTitle) => "Taxa de processamento de amostras",
-        (Language::En, ResultsThroughputUnit) => "10⁶ samples/s",
-        (Language::PtBr, ResultsThroughputUnit) => "10⁶ amostras/s",
+        (Language::En, ResultsThroughputUnit) => "10³ samples/s",
+        (Language::PtBr, ResultsThroughputUnit) => "10³ amostras/s",
         (Language::En, ResultsThroughputDescription) => "The reduction in GPU execution time enables a larger number of samples to be processed within the same period, reducing the computational time required to accumulate a given number of samples.",
         (Language::PtBr, ResultsThroughputDescription) => "A redução do tempo de execução na GPU permite processar uma quantidade maior de amostras em um mesmo intervalo, diminuindo o tempo computacional necessário para acumular uma determinada quantidade de amostras.",
 
@@ -375,8 +375,8 @@ pub fn translate(lang: Language, key: Text) -> &'static str {
         (Language::PtBr, ResultsRaysTitle) => "Quantidade média de raios por amostra",
         (Language::En, ResultsRaysUnit) => "Rays/sample",
         (Language::PtBr, ResultsRaysUnit) => "Raios/amostra",
-        (Language::En, ResultsRaysDescription) => "The Sponza Atrium presented the highest average number of rays per sample in both implementations. Differences in ray counts between the implementations indicate that their effective rendering workloads are not strictly identical, which must be considered when interpreting the measured speedups.",
-        (Language::PtBr, ResultsRaysDescription) => "O cenário Sponza Atrium apresentou a maior quantidade média de raios por amostra em ambas as implementações. As diferenças na quantidade de raios entre as implementações indicam que suas cargas de trabalho efetivas não são estritamente idênticas, o que deve ser considerado na interpretação dos fatores de aceleração obtidos.",
+        (Language::En, ResultsRaysDescription) => "The Sponza Atrium presented the highest average number of rays per sample. The minimal differences in ray counts between the implementations indicate that their effective rendering workloads are very similar, which helps a fair comparison between the two variants.",
+        (Language::PtBr, ResultsRaysDescription) => "O cenário Sponza Atrium apresentou a maior quantidade média de raios por amostra. As diferenças mínimas na quantidade de raios entre as implementações indicam que suas cargas de trabalho efetivas são bem similares, o que ajuda a realizar uma comparação justa entre as variantes.",
 
         (Language::En, ResultsTraversalTitle) => "Acceleration structure traversal",
         (Language::PtBr, ResultsTraversalTitle) => "Travessia da estrutura de aceleração",

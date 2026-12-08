@@ -46,8 +46,8 @@ pub fn Results() -> impl IntoView {
                     <ComparisonChart
                         title=Text::ResultsThroughputTitle
                         translated_unit=Text::ResultsThroughputUnit
-                        metric=|result: &ImplementationResults| {result.samples_per_second / 1_000_000.0}
-                        precision=2
+                        metric=|result: &ImplementationResults| {result.samples_per_second / 1_000.0}
+                        precision=1
                     />
                     <p>{tr(Text::ResultsThroughputDescription)}</p>
                 </div>
